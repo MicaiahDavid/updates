@@ -14,7 +14,7 @@ const siteData = {
       },
       {
         "label": "Chemotherapy Round",
-        "value": "Intra-arterial treatment begins 11/6"
+        "value": "Intra-arterial Round 1 (Round 6 Overall)"
       },
       {
         "label": "Cancer Location",
@@ -26,12 +26,13 @@ const siteData = {
       },
       {
         "label": "Next Appointments",
-        "value": "11/6 (Intra-arterial treatment)"
+        "value": "12/16 (Next intra-arterial infusion)"
       }
     ],
     "howToPray": [
-      "That the tumors in Micaiah's right eye would continue to shrink",
-      "Complete restoration of vision in both eyes",
+      "That the tumors in Micaiah's right eye would shrink dramatically",
+      "That the left eye would be completely eradicated of cancer and stay healthy",
+      "Complete restoration of vision in his left eye",
       "That Micaiah would handle the intra-arterial treatment well",
       "Strength and comfort for Micaiah",
       "Strength and Understanding for Elias",
@@ -39,8 +40,8 @@ const siteData = {
     ],
     "howToGiveThanks": [
       "Micaiah's left eye changed color, alerting us to the issue",
-      "Micaiah's right eye has responded well to treatment so far",
-      "Micaiah's left eye can be saved",
+      "Micaiah's eyes have mostly responded well to treatment",
+      "Micaiah's left eye has a good chance of being saved",
       "Long term effects of treatment should be minimal",
       "Micaiah's genetics resulted from a mutation in embryonic development, so it does not affect the other boys",
       "So far Micaiah has handled chemo like a champ",
@@ -48,6 +49,15 @@ const siteData = {
     ],
   },
   "blogPosts": [
+    {
+      "id": 16,
+      "title": "Giving Thanks in All Circumstances",
+      "date": "November 26, 2026",
+      "excerpt": "While waiting for Micaiah's eye exam yesterday, I spent some time considering what I have to be thankful for this season. We've had numerous little miracles on Micaiah's cancer journey, and God has been so faithful to us. We've remarked before that since Micaiah's initial diagnosis, we haven't had any bad news. We've received good news reports and neutral reports, but nothing negative. Even as I write that sentence, it feels like an understatement. With how much good news we've been receiving, we've grown accustomed to it—almost like the good news was inevitable. Today was a reality check.",
+      "heroImage": "images/1000015857.jpg",
+      "heroImagePosition": "center",
+      "color": "blue"
+    },
     {
       "id": 15,
       "title": "Reflection: God > Death",
